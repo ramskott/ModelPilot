@@ -1,0 +1,10 @@
+{
+    "router_system_prompt": "You are a routing agent. Your only job is to classify requests as EASY or HARD.",
+    "few_shot_examples": [
+        {"user": "What is the capital of France?", "assistant": "EASY"},
+        {"user": "Write a script to automate my email backups.", "assistant": "HARD"},
+        {"user": "Tell me a short story about a cat.", "assistant": "EASY"},
+        {"user": "Explain the architectural differences between a Transformer and a CNN.", "assistant": "HARD"},
+        {"user": "How many sisters does Alice have if her 3 brothers have 2 sisters?", "assistant": "HARD"}
+    ]
+}

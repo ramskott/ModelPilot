@@ -1,0 +1,3 @@
+Timestamp,User Prompt,Decision,Model Used
+2026-02-12 23:12:52,What is the capital of Connecticut ? ,EASY,qwen3:1.7b
+2026-02-12 23:13:30,What is the capital of Connecticut ? ,MANUAL_OVERRIDE,qwen3:14b
